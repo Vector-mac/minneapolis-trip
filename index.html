@@ -109,6 +109,23 @@
         .restaurant-name {
             font-weight: 600;
             font-size: 1rem;
+            color: #667eea;
+            text-decoration: none;
+        }
+        .restaurant-name:hover {
+            text-decoration: underline;
+        }
+        .map-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 0.75rem;
+            color: #4285f4;
+            text-decoration: none;
+            margin-top: 8px;
+        }
+        .map-link:hover {
+            text-decoration: underline;
         }
         .rating {
             display: flex;
@@ -248,7 +265,7 @@
                 <span class="time">FRI</span>
                 <div class="event-details">
                     <h3>Arrive Minneapolis</h3>
-                    <p>Check-in: Marriott City Center<br>30 South 7th Street</p>
+                    <p>Check-in: <a href="https://www.google.com/maps/search/?api=1&query=Minneapolis+Marriott+City+Center" target="_blank" style="color:#667eea;">Marriott City Center 📍</a><br>30 South 7th Street</p>
                 </div>
             </div>
             
@@ -272,7 +289,7 @@
                 <span class="time">SAT<br>5:30P</span>
                 <div class="event-details">
                     <h3>🎵 Morgan Wallen Concert</h3>
-                    <p>U.S. Bank Stadium • 8 min walk from hotel</p>
+                    <p><a href="https://www.google.com/maps/search/?api=1&query=U.S.+Bank+Stadium+Minneapolis" target="_blank" style="color:#667eea;">U.S. Bank Stadium 📍</a> • 8 min walk from hotel</p>
                 </div>
             </div>
             
@@ -309,7 +326,7 @@
             
             <div class="restaurant-card" data-id="mannys">
                 <div class="restaurant-header">
-                    <span class="restaurant-name">Manny's Steakhouse</span>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Manny's+Steakhouse+Minneapolis" target="_blank" class="restaurant-name">Manny's Steakhouse 📍</a>
                     <div class="rating">
                         <button class="thumb-btn" onclick="rate('mannys', 'up')">👍</button>
                         <button class="thumb-btn" onclick="rate('mannys', 'down')">👎</button>
@@ -321,7 +338,7 @@
             
             <div class="restaurant-card" data-id="murrays">
                 <div class="restaurant-header">
-                    <span class="restaurant-name">Murray's</span>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Murray's+Restaurant+Minneapolis" target="_blank" class="restaurant-name">Murray's 📍</a>
                     <div class="rating">
                         <button class="thumb-btn" onclick="rate('murrays', 'up')">👍</button>
                         <button class="thumb-btn" onclick="rate('murrays', 'down')">👎</button>
@@ -333,7 +350,7 @@
             
             <div class="restaurant-card" data-id="matts">
                 <div class="restaurant-header">
-                    <span class="restaurant-name">Matt's Bar</span>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Matt's+Bar+Minneapolis+Jucy+Lucy" target="_blank" class="restaurant-name">Matt's Bar 📍</a>
                     <div class="rating">
                         <button class="thumb-btn" onclick="rate('matts', 'up')">👍</button>
                         <button class="thumb-btn" onclick="rate('matts', 'down')">👎</button>
@@ -350,7 +367,7 @@
             
             <div class="restaurant-card" data-id="spoon">
                 <div class="restaurant-header">
-                    <span class="restaurant-name">Spoon and Stable</span>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Spoon+and+Stable+Minneapolis" target="_blank" class="restaurant-name">Spoon and Stable 📍</a>
                     <div class="rating">
                         <button class="thumb-btn" onclick="rate('spoon', 'up')">👍</button>
                         <button class="thumb-btn" onclick="rate('spoon', 'down')">👎</button>
@@ -362,7 +379,7 @@
             
             <div class="restaurant-card" data-id="redrabbit">
                 <div class="restaurant-header">
-                    <span class="restaurant-name">Red Rabbit</span>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Red+Rabbit+Minneapolis" target="_blank" class="restaurant-name">Red Rabbit 📍</a>
                     <div class="rating">
                         <button class="thumb-btn" onclick="rate('redrabbit', 'up')">👍</button>
                         <button class="thumb-btn" onclick="rate('redrabbit', 'down')">👎</button>
@@ -377,8 +394,8 @@
         <div class="section">
             <h2>☕ Coffee Spots</h2>
             <div class="tips-list">
-                <li><strong>Spyhouse Coffee</strong> — Local favorite, 4.4★, 2 blocks from hotel</li>
-                <li><strong>Vitality Roasting</strong> — Solid local roaster</li>
+                <li><a href="https://www.google.com/maps/search/?api=1&query=Spyhouse+Coffee+Minneapolis" target="_blank" style="color:#667eea;"><strong>Spyhouse Coffee 📍</strong></a> — Local favorite, 4.4★, 2 blocks from hotel</li>
+                <li><a href="https://www.google.com/maps/search/?api=1&query=Vitality+Roasting+Minneapolis" target="_blank" style="color:#667eea;"><strong>Vitality Roasting 📍</strong></a> — Solid local roaster</li>
                 <li><strong>Starbucks</strong> — In your Marriott lobby (reliable fallback)</li>
             </div>
         </div>
