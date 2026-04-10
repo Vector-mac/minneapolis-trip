@@ -172,6 +172,10 @@
             margin-top: 10px;
             font-size: 0.85rem;
         }
+        .note.atlas {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+        }
         .weather-card {
             display: flex;
             align-items: center;
@@ -232,6 +236,30 @@
             background: rgba(255,255,255,0.3);
             font-weight: 600;
         }
+        .transit-card {
+            background: #f0f7ff;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 12px;
+            border-left: 4px solid #0066cc;
+        }
+        .transit-card h4 {
+            color: #0066cc;
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .transit-detail {
+            font-size: 0.85rem;
+            color: #555;
+            margin-bottom: 4px;
+        }
+        .transit-time {
+            font-weight: 600;
+            color: #0066cc;
+        }
         .updated {
             text-align: center;
             color: #999;
@@ -242,9 +270,9 @@
 </head>
 <body>
     <div class="header">
-        <h1>🎸 Minneapolis Trip</h1>
+        <h1>Minneapolis Trip</h1>
         <p>April 10-12, 2026 • Jeff + Marcie</p>
-        <button class="refresh-btn" onclick="location.reload()">🔄 Refresh</button>
+        <button class="refresh-btn" onclick="location.reload()">Refresh</button>
     </div>
 
     <div class="container">
@@ -257,6 +285,37 @@
             </div>
         </div>
 
+        <!-- Atlas Message Area -->
+        <div class="section" id="atlas-messages">
+            <h2>Atlas Updates</h2>
+            <div class="note atlas">
+                <strong>Thursday 10:30 PM:</strong> All set for tomorrow! Check-in opens at 8:45 AM. Light rail is your best bet from MSP — see Transit section below. Weather looks good, pack that light jacket. Have an amazing weekend! 🤠
+            </div>
+        </div>
+
+        <!-- Transit -->
+        <div class="section">
+            <h2>🚊 Airport Transit</h2>
+            
+            <div class="transit-card">
+                <h4>🛬 Friday: MSP Airport → Downtown</h4>
+                <p class="transit-detail"><span class="transit-time">Blue Line Light Rail</span> — $2.50 per person</p>
+                <p class="transit-detail">📍 Follow signs to "Ground Transport/Light Rail" at baggage claim</p>
+                <p class="transit-detail">⏱️ ~25 minutes to Government Plaza (2 blocks from hotel)</p>
+                <p class="transit-detail">🚊 Runs every 10-15 minutes</p>
+                <p class="transit-detail"><a href="https://www.metrotransit.org/metro-blue-line" target="_blank" style="color:#0066cc;">Metro Transit Blue Line info</a></p>
+            </div>
+            
+            <div class="transit-card">
+                <h4>🛫 Sunday: Downtown → MSP Airport</h4>
+                <p class="transit-detail"><span class="transit-time">Recommended departure: 7:45 AM</span></p>
+                <p class="transit-detail">🚊 Blue Line from Government Plaza (2 blocks from hotel)</p>
+                <p class="transit-detail">⏱️ ~25 minutes to airport</p>
+                <p class="transit-detail">✈️ Arrives airport by 8:10 AM — plenty of time for 9:45 AM flight</p>
+                <p class="transit-detail">💡 Earlier is fine too — grab coffee at airport</p>
+            </div>
+        </div>
+
         <!-- Itinerary -->
         <div class="section">
             <h2>📅 Itinerary</h2>
@@ -265,7 +324,7 @@
                 <span class="time">FRI</span>
                 <div class="event-details">
                     <h3>Arrive Minneapolis</h3>
-                    <p>Check-in: <a href="https://www.google.com/maps/search/?api=1&query=Minneapolis+Marriott+City+Center" target="_blank" style="color:#667eea;">Marriott City Center 📍</a><br>30 South 7th Street</p>
+                    <p>1:40 PM — Land at MSP<br>2:15 PM — Light rail to downtown<br>Check-in: <a href="https://www.google.com/maps/search/?api=1&query=Minneapolis+Marriott+City+Center" target="_blank" style="color:#667eea;">Marriott City Center</a><br>30 South 7th Street</p>
                 </div>
             </div>
             
@@ -288,8 +347,8 @@
             <div class="itinerary-item">
                 <span class="time">SAT<br>5:30P</span>
                 <div class="event-details">
-                    <h3>🎵 Morgan Wallen Concert</h3>
-                    <p><a href="https://www.google.com/maps/search/?api=1&query=U.S.+Bank+Stadium+Minneapolis" target="_blank" style="color:#667eea;">U.S. Bank Stadium 📍</a> • 8 min walk from hotel</p>
+                    <h3>Morgan Wallen Concert</h3>
+                    <p><a href="https://www.google.com/maps/search/?api=1&query=U.S.+Bank+Stadium+Minneapolis" target="_blank" style="color:#667eea;">U.S. Bank Stadium</a> • 8 min walk from hotel</p>
                 </div>
             </div>
             
@@ -297,22 +356,22 @@
                 <span class="time">SUN</span>
                 <div class="event-details">
                     <h3>Check-out + Depart</h3>
-                    <p>12:00 PM checkout</p>
+                    <p>12:00 PM checkout<br>7:45 AM — Leave for airport via light rail</p>
                 </div>
             </div>
         </div>
 
         <!-- Concert Info -->
         <div class="section">
-            <h2>🎵 Concert Details</h2>
+            <h2>Concert Details</h2>
             <div class="concert-info">
                 <h3>Morgan Wallen — Still The Problem Tour</h3>
                 <p>Saturday, April 11 • 5:30 PM</p>
                 <div class="lineup">
-                    <div class="lineup-item headliner">🌟 Morgan Wallen</div>
-                    <div class="lineup-item">🎸 HARDY</div>
-                    <div class="lineup-item">🎤 Gavin Adcock</div>
-                    <div class="lineup-item">🎤 Vincent Mason</div>
+                    <div class="lineup-item headliner">Morgan Wallen</div>
+                    <div class="lineup-item">HARDY</div>
+                    <div class="lineup-item">Gavin Adcock</div>
+                    <div class="lineup-item">Vincent Mason</div>
                 </div>
             </div>
             <div class="note">
@@ -322,11 +381,11 @@
 
         <!-- Friday Dinner -->
         <div class="section">
-            <h2>🥩 Friday Dinner Options</h2>
+            <h2>Friday Dinner Options</h2>
             
             <div class="restaurant-card" data-id="mannys">
                 <div class="restaurant-header">
-                    <a href="https://www.google.com/maps/search/?api=1&query=Manny's+Steakhouse+Minneapolis" target="_blank" class="restaurant-name">Manny's Steakhouse 📍</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Manny's+Steakhouse+Minneapolis" target="_blank" class="restaurant-name">Manny's Steakhouse</a>
                     <div class="rating">
                         <button class="thumb-btn" onclick="rate('mannys', 'up')">👍</button>
                         <button class="thumb-btn" onclick="rate('mannys', 'down')">👎</button>
@@ -338,7 +397,7 @@
             
             <div class="restaurant-card" data-id="murrays">
                 <div class="restaurant-header">
-                    <a href="https://www.google.com/maps/search/?api=1&query=Murray's+Restaurant+Minneapolis" target="_blank" class="restaurant-name">Murray's 📍</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Murray's+Restaurant+Minneapolis" target="_blank" class="restaurant-name">Murray's</a>
                     <div class="rating">
                         <button class="thumb-btn" onclick="rate('murrays', 'up')">👍</button>
                         <button class="thumb-btn" onclick="rate('murrays', 'down')">👎</button>
@@ -350,7 +409,7 @@
             
             <div class="restaurant-card" data-id="matts">
                 <div class="restaurant-header">
-                    <a href="https://www.google.com/maps/search/?api=1&query=Matt's+Bar+Minneapolis+Jucy+Lucy" target="_blank" class="restaurant-name">Matt's Bar 📍</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Matt's+Bar+Minneapolis+Jucy+Lucy" target="_blank" class="restaurant-name">Matt's Bar</a>
                     <div class="rating">
                         <button class="thumb-btn" onclick="rate('matts', 'up')">👍</button>
                         <button class="thumb-btn" onclick="rate('matts', 'down')">👎</button>
@@ -363,11 +422,11 @@
 
         <!-- Saturday Pre-Concert -->
         <div class="section">
-            <h2>🍽️ Saturday Pre-Concert</h2>
+            <h2>Saturday Pre-Concert</h2>
             
             <div class="restaurant-card" data-id="spoon">
                 <div class="restaurant-header">
-                    <a href="https://www.google.com/maps/search/?api=1&query=Spoon+and+Stable+Minneapolis" target="_blank" class="restaurant-name">Spoon and Stable 📍</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Spoon+and+Stable+Minneapolis" target="_blank" class="restaurant-name">Spoon and Stable</a>
                     <div class="rating">
                         <button class="thumb-btn" onclick="rate('spoon', 'up')">👍</button>
                         <button class="thumb-btn" onclick="rate('spoon', 'down')">👎</button>
@@ -379,7 +438,7 @@
             
             <div class="restaurant-card" data-id="redrabbit">
                 <div class="restaurant-header">
-                    <a href="https://www.google.com/maps/search/?api=1&query=Red+Rabbit+Minneapolis" target="_blank" class="restaurant-name">Red Rabbit 📍</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Red+Rabbit+Minneapolis" target="_blank" class="restaurant-name">Red Rabbit</a>
                     <div class="rating">
                         <button class="thumb-btn" onclick="rate('redrabbit', 'up')">👍</button>
                         <button class="thumb-btn" onclick="rate('redrabbit', 'down')">👎</button>
@@ -392,17 +451,17 @@
 
         <!-- Coffee -->
         <div class="section">
-            <h2>☕ Coffee Spots</h2>
+            <h2>Coffee Spots</h2>
             <div class="tips-list">
-                <li><a href="https://www.google.com/maps/search/?api=1&query=Spyhouse+Coffee+Minneapolis" target="_blank" style="color:#667eea;"><strong>Spyhouse Coffee 📍</strong></a> — Local favorite, 4.4★, 2 blocks from hotel</li>
-                <li><a href="https://www.google.com/maps/search/?api=1&query=Vitality+Roasting+Minneapolis" target="_blank" style="color:#667eea;"><strong>Vitality Roasting 📍</strong></a> — Solid local roaster</li>
+                <li><a href="https://www.google.com/maps/search/?api=1&query=Spyhouse+Coffee+Minneapolis" target="_blank" style="color:#667eea;"><strong>Spyhouse Coffee</strong></a> — Local favorite, 4.4★, 2 blocks from hotel</li>
+                <li><a href="https://www.google.com/maps/search/?api=1&query=Vitality+Roasting+Minneapolis" target="_blank" style="color:#667eea;"><strong>Vitality Roasting</strong></a> — Solid local roaster</li>
                 <li><strong>Starbucks</strong> — In your Marriott lobby (reliable fallback)</li>
             </div>
         </div>
 
         <!-- Saturday Activities -->
         <div class="section">
-            <h2>🎯 Saturday Morning Options</h2>
+            <h2>Saturday Morning Options</h2>
             <div class="tips-list">
                 <li><strong>Walker Art Center + Sculpture Garden</strong> — Iconic spoon bridge, free garden, 10 min away</li>
                 <li><strong>Minnehaha Falls</strong> — Beautiful waterfall park, 15 min away</li>
@@ -412,7 +471,7 @@
 
         <!-- Tips -->
         <div class="section">
-            <h2>💡 Local Tips</h2>
+            <h2>Local Tips</h2>
             <div class="tips-list">
                 <li><strong>Skyway System:</strong> 9 miles of enclosed walkways — great if weather turns</li>
                 <li><strong>Light Rail:</strong> $2.50 from airport to downtown, drops at stadium</li>
@@ -422,8 +481,8 @@
         </div>
 
         <div class="updated">
-            Last updated: April 6, 2026<br>
-            Tap 🔄 Refresh for latest info
+            Last updated: April 9, 2026<br>
+            Tap Refresh for latest info
         </div>
     </div>
 
